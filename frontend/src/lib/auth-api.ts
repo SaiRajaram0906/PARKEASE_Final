@@ -3,6 +3,8 @@
  * in the browser and sent with every API request (see AuthContext).
  */
 import type { AuthUser } from "@/context/AuthContext";
+import { apiUrl } from "@/lib/api-url";
+import { apiUrl } from "@/lib/api-url";
 
 export const TOKEN_KEY = "parkease_token";
 
@@ -22,7 +24,7 @@ export class ApiRequestError extends Error {
 
 export async function apiRequest<T>(path: string, options: { method?: string; body?: unknown } = {}): Promise<T> {
   const token = storedToken();
-  const response = await fetch(`/api${path}`, {
+  const response = await fetch(apiUrl(path), {
     method: options.method ?? "GET",
     headers: {
       ...(options.body !== undefined ? { "Content-Type": "application/json" } : {}),
@@ -84,3 +86,5 @@ export const listAllUsers = () => apiRequest<AdminUser[]>("/admin/users");
 export const listAllSpots = () => apiRequest<AdminSpot[]>("/admin/spots");
 export const changeUserRole = (id: number, role: string) =>
   apiRequest<AuthUser>(`/admin/users/${id}/role`, { method: "PATCH", body: { role } });
+
+

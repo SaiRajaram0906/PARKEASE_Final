@@ -6,6 +6,7 @@
  */
 import { useQuery, type UseQueryResult } from "@tanstack/react-query";
 import { storedToken } from "@/lib/auth-api";
+import { apiUrl } from "@/lib/api-url";
 
 export class DsError extends Error {
   constructor(
@@ -21,7 +22,7 @@ async function dsFetch<T>(path: string, init?: RequestInit): Promise<T> {
   let response: Response;
   try {
     const token = storedToken();
-    response = await fetch(`/api${path}`, {
+    response = await fetch(apiUrl(path), {
       ...init,
       headers: { ...(init?.headers ?? {}), ...(token ? { Authorization: `Bearer ${token}` } : {}) },
     });
@@ -462,3 +463,4 @@ export const rupees = (value: number | null | undefined, digits = 0) =>
   value === null || value === undefined
     ? "–"
     : `₹${value.toLocaleString("en-IN", { maximumFractionDigits: digits, minimumFractionDigits: 0 })}`;
+
