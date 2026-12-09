@@ -1,0 +1,791 @@
+{
+ "synthetic_data": true,
+ "note": "Demo links between ParkEase accounts and the synthetic history.",
+ "demo_driver": {
+  "dataset_user_id": "DRV1048",
+  "bookings": 60
+ },
+ "demo_owner": {
+  "dataset_user_id": "OWN0028",
+  "listings": 7,
+  "bookings": 605
+ },
+ "other_owners": [
+  {
+   "dataset_user_id": "OWN0142"
+  },
+  {
+   "dataset_user_id": "OWN0100"
+  },
+  {
+   "dataset_user_id": "OWN0092"
+  },
+  {
+   "dataset_user_id": "OWN0062"
+  },
+  {
+   "dataset_user_id": "OWN0045"
+  },
+  {
+   "dataset_user_id": "OWN0176"
+  },
+  {
+   "dataset_user_id": "OWN0211"
+  },
+  {
+   "dataset_user_id": "OWN0262"
+  },
+  {
+   "dataset_user_id": "OWN0293"
+  },
+  {
+   "dataset_user_id": "OWN0282"
+  },
+  {
+   "dataset_user_id": "OWN0202"
+  },
+  {
+   "dataset_user_id": "OWN0171"
+  },
+  {
+   "dataset_user_id": "OWN0155"
+  },
+  {
+   "dataset_user_id": "OWN0203"
+  },
+  {
+   "dataset_user_id": "OWN0051"
+  },
+  {
+   "dataset_user_id": "OWN0135"
+  }
+ ],
+ "listings": [
+  {
+   "dataset_slot_id": "SLOT0003",
+   "dataset_owner_id": "OWN0142",
+   "parking_zone": "Zone A",
+   "name": "Central business district Parking 01 (Zone A)",
+   "latitude": 13.055344,
+   "longitude": 80.234584,
+   "capacity": 5,
+   "base_price_per_hour": 75,
+   "vehicle_type_supported": "Car"
+  },
+  {
+   "dataset_slot_id": "SLOT0013",
+   "dataset_owner_id": "OWN0062",
+   "parking_zone": "Zone E",
+   "name": "University campus Parking 01 (Zone E)",
+   "latitude": 13.043023,
+   "longitude": 80.207404,
+   "capacity": 4,
+   "base_price_per_hour": 30,
+   "vehicle_type_supported": "All"
+  },
+  {
+   "dataset_slot_id": "SLOT0014",
+   "dataset_owner_id": "OWN0211",
+   "parking_zone": "Zone D",
+   "name": "Transit hub Parking 01 (Zone D)",
+   "latitude": 13.07838,
+   "longitude": 80.249877,
+   "capacity": 5,
+   "base_price_per_hour": 50,
+   "vehicle_type_supported": "SUV"
+  },
+  {
+   "dataset_slot_id": "SLOT0017",
+   "dataset_owner_id": "OWN0211",
+   "parking_zone": "Zone D",
+   "name": "Transit hub Parking 02 (Zone D)",
+   "latitude": 13.078279,
+   "longitude": 80.251766,
+   "capacity": 3,
+   "base_price_per_hour": 20,
+   "vehicle_type_supported": "Two-Wheeler"
+  },
+  {
+   "dataset_slot_id": "SLOT0019",
+   "dataset_owner_id": "OWN0142",
+   "parking_zone": "Zone F",
+   "name": "Hospital area Parking 01 (Zone F)",
+   "latitude": 13.050831,
+   "longitude": 80.25016,
+   "capacity": 3,
+   "base_price_per_hour": 60,
+   "vehicle_type_supported": "SUV"
+  },
+  {
+   "dataset_slot_id": "SLOT0020",
+   "dataset_owner_id": "OWN0176",
+   "parking_zone": "Zone C",
+   "name": "Shopping and leisure district Parking 01 (Zone C)",
+   "latitude": 13.075287,
+   "longitude": 80.228739,
+   "capacity": 8,
+   "base_price_per_hour": 20,
+   "vehicle_type_supported": "Two-Wheeler"
+  },
+  {
+   "dataset_slot_id": "SLOT0033",
+   "dataset_owner_id": "OWN0045",
+   "parking_zone": "Zone C",
+   "name": "Shopping and leisure district Parking 02 (Zone C)",
+   "latitude": 13.068605,
+   "longitude": 80.224879,
+   "capacity": 2,
+   "base_price_per_hour": 45,
+   "vehicle_type_supported": "Car"
+  },
+  {
+   "dataset_slot_id": "SLOT0044",
+   "dataset_owner_id": "OWN0092",
+   "parking_zone": "Zone B",
+   "name": "IT / office corridor Parking 01 (Zone B)",
+   "latitude": 13.027649,
+   "longitude": 80.264953,
+   "capacity": 4,
+   "base_price_per_hour": 65,
+   "vehicle_type_supported": "All"
+  },
+  {
+   "dataset_slot_id": "SLOT0046",
+   "dataset_owner_id": "OWN0135",
+   "parking_zone": "Zone H",
+   "name": "Suburban outskirts Parking 01 (Zone H)",
+   "latitude": 13.098082,
+   "longitude": 80.188267,
+   "capacity": 1,
+   "base_price_per_hour": 15,
+   "vehicle_type_supported": "Car"
+  },
+  {
+   "dataset_slot_id": "SLOT0048",
+   "dataset_owner_id": "OWN0045",
+   "parking_zone": "Zone B",
+   "name": "IT / office corridor Parking 02 (Zone B)",
+   "latitude": 13.035062,
+   "longitude": 80.26657,
+   "capacity": 6,
+   "base_price_per_hour": 50,
+   "vehicle_type_supported": "Car"
+  },
+  {
+   "dataset_slot_id": "SLOT0050",
+   "dataset_owner_id": "OWN0051",
+   "parking_zone": "Zone H",
+   "name": "Suburban outskirts Parking 02 (Zone H)",
+   "latitude": 13.086441,
+   "longitude": 80.205718,
+   "capacity": 6,
+   "base_price_per_hour": 10,
+   "vehicle_type_supported": "Two-Wheeler"
+  },
+  {
+   "dataset_slot_id": "SLOT0066",
+   "dataset_owner_id": "OWN0262",
+   "parking_zone": "Zone D",
+   "name": "Transit hub Parking 03 (Zone D)",
+   "latitude": 13.079736,
+   "longitude": 80.248104,
+   "capacity": 6,
+   "base_price_per_hour": 45,
+   "vehicle_type_supported": "All"
+  },
+  {
+   "dataset_slot_id": "SLOT0069",
+   "dataset_owner_id": "OWN0045",
+   "parking_zone": "Zone C",
+   "name": "Shopping and leisure district Parking 03 (Zone C)",
+   "latitude": 13.073353,
+   "longitude": 80.228962,
+   "capacity": 3,
+   "base_price_per_hour": 85,
+   "vehicle_type_supported": "Car"
+  },
+  {
+   "dataset_slot_id": "SLOT0075",
+   "dataset_owner_id": "OWN0100",
+   "parking_zone": "Zone A",
+   "name": "Central business district Parking 02 (Zone A)",
+   "latitude": 13.060884,
+   "longitude": 80.238926,
+   "capacity": 4,
+   "base_price_per_hour": 25,
+   "vehicle_type_supported": "Two-Wheeler"
+  },
+  {
+   "dataset_slot_id": "SLOT0094",
+   "dataset_owner_id": "OWN0062",
+   "parking_zone": "Zone B",
+   "name": "IT / office corridor Parking 03 (Zone B)",
+   "latitude": 13.039345,
+   "longitude": 80.262411,
+   "capacity": 3,
+   "base_price_per_hour": 55,
+   "vehicle_type_supported": "Car"
+  },
+  {
+   "dataset_slot_id": "SLOT0095",
+   "dataset_owner_id": "OWN0293",
+   "parking_zone": "Zone E",
+   "name": "University campus Parking 02 (Zone E)",
+   "latitude": 13.041589,
+   "longitude": 80.210708,
+   "capacity": 4,
+   "base_price_per_hour": 10,
+   "vehicle_type_supported": "Two-Wheeler"
+  },
+  {
+   "dataset_slot_id": "SLOT0101",
+   "dataset_owner_id": "OWN0202",
+   "parking_zone": "Zone F",
+   "name": "Hospital area Parking 02 (Zone F)",
+   "latitude": 13.050587,
+   "longitude": 80.24508,
+   "capacity": 6,
+   "base_price_per_hour": 20,
+   "vehicle_type_supported": "Two-Wheeler"
+  },
+  {
+   "dataset_slot_id": "SLOT0118",
+   "dataset_owner_id": "OWN0202",
+   "parking_zone": "Zone F",
+   "name": "Hospital area Parking 03 (Zone F)",
+   "latitude": 13.04625,
+   "longitude": 80.25237,
+   "capacity": 5,
+   "base_price_per_hour": 15,
+   "vehicle_type_supported": "Two-Wheeler"
+  },
+  {
+   "dataset_slot_id": "SLOT0120",
+   "dataset_owner_id": "OWN0211",
+   "parking_zone": "Zone D",
+   "name": "Transit hub Parking 04 (Zone D)",
+   "latitude": 13.07747,
+   "longitude": 80.250472,
+   "capacity": 4,
+   "base_price_per_hour": 50,
+   "vehicle_type_supported": "Car"
+  },
+  {
+   "dataset_slot_id": "SLOT0132",
+   "dataset_owner_id": "OWN0100",
+   "parking_zone": "Zone A",
+   "name": "Central business district Parking 03 (Zone A)",
+   "latitude": 13.059978,
+   "longitude": 80.243213,
+   "capacity": 2,
+   "base_price_per_hour": 30,
+   "vehicle_type_supported": "Two-Wheeler"
+  },
+  {
+   "dataset_slot_id": "SLOT0143",
+   "dataset_owner_id": "OWN0155",
+   "parking_zone": "Zone G",
+   "name": "Residential north Parking 01 (Zone G)",
+   "latitude": 13.092749,
+   "longitude": 80.228096,
+   "capacity": 8,
+   "base_price_per_hour": 20,
+   "vehicle_type_supported": "All"
+  },
+  {
+   "dataset_slot_id": "SLOT0152",
+   "dataset_owner_id": "OWN0100",
+   "parking_zone": "Zone A",
+   "name": "Central business district Parking 04 (Zone A)",
+   "latitude": 13.052032,
+   "longitude": 80.237713,
+   "capacity": 4,
+   "base_price_per_hour": 95,
+   "vehicle_type_supported": "SUV"
+  },
+  {
+   "dataset_slot_id": "SLOT0155",
+   "dataset_owner_id": "OWN0155",
+   "parking_zone": "Zone G",
+   "name": "Residential north Parking 02 (Zone G)",
+   "latitude": 13.097915,
+   "longitude": 80.231328,
+   "capacity": 6,
+   "base_price_per_hour": 20,
+   "vehicle_type_supported": "All"
+  },
+  {
+   "dataset_slot_id": "SLOT0161",
+   "dataset_owner_id": "OWN0135",
+   "parking_zone": "Zone H",
+   "name": "Suburban outskirts Parking 03 (Zone H)",
+   "latitude": 13.091264,
+   "longitude": 80.200587,
+   "capacity": 4,
+   "base_price_per_hour": 20,
+   "vehicle_type_supported": "SUV"
+  },
+  {
+   "dataset_slot_id": "SLOT0176",
+   "dataset_owner_id": "OWN0100",
+   "parking_zone": "Zone A",
+   "name": "Central business district Parking 05 (Zone A)",
+   "latitude": 13.058264,
+   "longitude": 80.236364,
+   "capacity": 4,
+   "base_price_per_hour": 85,
+   "vehicle_type_supported": "SUV"
+  },
+  {
+   "dataset_slot_id": "SLOT0177",
+   "dataset_owner_id": "OWN0262",
+   "parking_zone": "Zone D",
+   "name": "Transit hub Parking 05 (Zone D)",
+   "latitude": 13.079307,
+   "longitude": 80.25515,
+   "capacity": 4,
+   "base_price_per_hour": 40,
+   "vehicle_type_supported": "All"
+  },
+  {
+   "dataset_slot_id": "SLOT0179",
+   "dataset_owner_id": "OWN0028",
+   "parking_zone": "Zone A",
+   "name": "Central business district Parking 06 (Zone A)",
+   "latitude": 13.057985,
+   "longitude": 80.247164,
+   "capacity": 4,
+   "base_price_per_hour": 80,
+   "vehicle_type_supported": "Car"
+  },
+  {
+   "dataset_slot_id": "SLOT0186",
+   "dataset_owner_id": "OWN0062",
+   "parking_zone": "Zone B",
+   "name": "IT / office corridor Parking 04 (Zone B)",
+   "latitude": 13.040882,
+   "longitude": 80.252726,
+   "capacity": 5,
+   "base_price_per_hour": 60,
+   "vehicle_type_supported": "Car"
+  },
+  {
+   "dataset_slot_id": "SLOT0194",
+   "dataset_owner_id": "OWN0045",
+   "parking_zone": "Zone C",
+   "name": "Shopping and leisure district Parking 04 (Zone C)",
+   "latitude": 13.067585,
+   "longitude": 80.221126,
+   "capacity": 6,
+   "base_price_per_hour": 50,
+   "vehicle_type_supported": "All"
+  },
+  {
+   "dataset_slot_id": "SLOT0199",
+   "dataset_owner_id": "OWN0203",
+   "parking_zone": "Zone G",
+   "name": "Residential north Parking 03 (Zone G)",
+   "latitude": 13.097096,
+   "longitude": 80.237035,
+   "capacity": 5,
+   "base_price_per_hour": 10,
+   "vehicle_type_supported": "Two-Wheeler"
+  },
+  {
+   "dataset_slot_id": "SLOT0211",
+   "dataset_owner_id": "OWN0092",
+   "parking_zone": "Zone B",
+   "name": "IT / office corridor Parking 05 (Zone B)",
+   "latitude": 13.032822,
+   "longitude": 80.272464,
+   "capacity": 8,
+   "base_price_per_hour": 45,
+   "vehicle_type_supported": "Car"
+  },
+  {
+   "dataset_slot_id": "SLOT0223",
+   "dataset_owner_id": "OWN0171",
+   "parking_zone": "Zone F",
+   "name": "Hospital area Parking 04 (Zone F)",
+   "latitude": 13.046685,
+   "longitude": 80.246715,
+   "capacity": 2,
+   "base_price_per_hour": 50,
+   "vehicle_type_supported": "All"
+  },
+  {
+   "dataset_slot_id": "SLOT0227",
+   "dataset_owner_id": "OWN0155",
+   "parking_zone": "Zone F",
+   "name": "Hospital area Parking 05 (Zone F)",
+   "latitude": 13.043914,
+   "longitude": 80.245802,
+   "capacity": 2,
+   "base_price_per_hour": 45,
+   "vehicle_type_supported": "All"
+  },
+  {
+   "dataset_slot_id": "SLOT0234",
+   "dataset_owner_id": "OWN0282",
+   "parking_zone": "Zone E",
+   "name": "University campus Parking 03 (Zone E)",
+   "latitude": 13.040085,
+   "longitude": 80.214082,
+   "capacity": 4,
+   "base_price_per_hour": 25,
+   "vehicle_type_supported": "SUV"
+  },
+  {
+   "dataset_slot_id": "SLOT0257",
+   "dataset_owner_id": "OWN0092",
+   "parking_zone": "Zone B",
+   "name": "IT / office corridor Parking 06 (Zone B)",
+   "latitude": 13.036417,
+   "longitude": 80.25826,
+   "capacity": 10,
+   "base_price_per_hour": 25,
+   "vehicle_type_supported": "Two-Wheeler"
+  },
+  {
+   "dataset_slot_id": "SLOT0259",
+   "dataset_owner_id": "OWN0293",
+   "parking_zone": "Zone E",
+   "name": "University campus Parking 04 (Zone E)",
+   "latitude": 13.046237,
+   "longitude": 80.207644,
+   "capacity": 3,
+   "base_price_per_hour": 10,
+   "vehicle_type_supported": "Two-Wheeler"
+  },
+  {
+   "dataset_slot_id": "SLOT0262",
+   "dataset_owner_id": "OWN0171",
+   "parking_zone": "Zone F",
+   "name": "Hospital area Parking 06 (Zone F)",
+   "latitude": 13.046613,
+   "longitude": 80.245111,
+   "capacity": 6,
+   "base_price_per_hour": 40,
+   "vehicle_type_supported": "All"
+  },
+  {
+   "dataset_slot_id": "SLOT0271",
+   "dataset_owner_id": "OWN0135",
+   "parking_zone": "Zone H",
+   "name": "Suburban outskirts Parking 04 (Zone H)",
+   "latitude": 13.095793,
+   "longitude": 80.188672,
+   "capacity": 4,
+   "base_price_per_hour": 15,
+   "vehicle_type_supported": "SUV"
+  },
+  {
+   "dataset_slot_id": "SLOT0274",
+   "dataset_owner_id": "OWN0211",
+   "parking_zone": "Zone A",
+   "name": "Central business district Parking 07 (Zone A)",
+   "latitude": 13.059418,
+   "longitude": 80.240976,
+   "capacity": 8,
+   "base_price_per_hour": 60,
+   "vehicle_type_supported": "Car"
+  },
+  {
+   "dataset_slot_id": "SLOT0282",
+   "dataset_owner_id": "OWN0293",
+   "parking_zone": "Zone E",
+   "name": "University campus Parking 05 (Zone E)",
+   "latitude": 13.039566,
+   "longitude": 80.209126,
+   "capacity": 8,
+   "base_price_per_hour": 10,
+   "vehicle_type_supported": "Two-Wheeler"
+  },
+  {
+   "dataset_slot_id": "SLOT0294",
+   "dataset_owner_id": "OWN0100",
+   "parking_zone": "Zone A",
+   "name": "Central business district Parking 08 (Zone A)",
+   "latitude": 13.061025,
+   "longitude": 80.239002,
+   "capacity": 3,
+   "base_price_per_hour": 55,
+   "vehicle_type_supported": "All"
+  },
+  {
+   "dataset_slot_id": "SLOT0299",
+   "dataset_owner_id": "OWN0211",
+   "parking_zone": "Zone D",
+   "name": "Transit hub Parking 06 (Zone D)",
+   "latitude": 13.078188,
+   "longitude": 80.250061,
+   "capacity": 3,
+   "base_price_per_hour": 65,
+   "vehicle_type_supported": "SUV"
+  },
+  {
+   "dataset_slot_id": "SLOT0307",
+   "dataset_owner_id": "OWN0262",
+   "parking_zone": "Zone D",
+   "name": "Transit hub Parking 07 (Zone D)",
+   "latitude": 13.071731,
+   "longitude": 80.247983,
+   "capacity": 5,
+   "base_price_per_hour": 20,
+   "vehicle_type_supported": "Two-Wheeler"
+  },
+  {
+   "dataset_slot_id": "SLOT0318",
+   "dataset_owner_id": "OWN0293",
+   "parking_zone": "Zone E",
+   "name": "University campus Parking 06 (Zone E)",
+   "latitude": 13.042238,
+   "longitude": 80.213379,
+   "capacity": 8,
+   "base_price_per_hour": 15,
+   "vehicle_type_supported": "Two-Wheeler"
+  },
+  {
+   "dataset_slot_id": "SLOT0355",
+   "dataset_owner_id": "OWN0202",
+   "parking_zone": "Zone F",
+   "name": "Hospital area Parking 07 (Zone F)",
+   "latitude": 13.039152,
+   "longitude": 80.247598,
+   "capacity": 2,
+   "base_price_per_hour": 20,
+   "vehicle_type_supported": "Two-Wheeler"
+  },
+  {
+   "dataset_slot_id": "SLOT0356",
+   "dataset_owner_id": "OWN0135",
+   "parking_zone": "Zone H",
+   "name": "Suburban outskirts Parking 05 (Zone H)",
+   "latitude": 13.088577,
+   "longitude": 80.189541,
+   "capacity": 4,
+   "base_price_per_hour": 15,
+   "vehicle_type_supported": "Car"
+  },
+  {
+   "dataset_slot_id": "SLOT0362",
+   "dataset_owner_id": "OWN0142",
+   "parking_zone": "Zone A",
+   "name": "Central business district Parking 09 (Zone A)",
+   "latitude": 13.059839,
+   "longitude": 80.236223,
+   "capacity": 8,
+   "base_price_per_hour": 65,
+   "vehicle_type_supported": "Car"
+  },
+  {
+   "dataset_slot_id": "SLOT0371",
+   "dataset_owner_id": "OWN0028",
+   "parking_zone": "Zone H",
+   "name": "Suburban outskirts Parking 06 (Zone H)",
+   "latitude": 13.088826,
+   "longitude": 80.20343,
+   "capacity": 4,
+   "base_price_per_hour": 10,
+   "vehicle_type_supported": "Two-Wheeler"
+  },
+  {
+   "dataset_slot_id": "SLOT0372",
+   "dataset_owner_id": "OWN0051",
+   "parking_zone": "Zone H",
+   "name": "Suburban outskirts Parking 07 (Zone H)",
+   "latitude": 13.100201,
+   "longitude": 80.210175,
+   "capacity": 5,
+   "base_price_per_hour": 10,
+   "vehicle_type_supported": "Two-Wheeler"
+  },
+  {
+   "dataset_slot_id": "SLOT0381",
+   "dataset_owner_id": "OWN0028",
+   "parking_zone": "Zone A",
+   "name": "Central business district Parking 10 (Zone A)",
+   "latitude": 13.0553,
+   "longitude": 80.238569,
+   "capacity": 1,
+   "base_price_per_hour": 30,
+   "vehicle_type_supported": "Two-Wheeler"
+  },
+  {
+   "dataset_slot_id": "SLOT0386",
+   "dataset_owner_id": "OWN0028",
+   "parking_zone": "Zone A",
+   "name": "Central business district Parking 11 (Zone A)",
+   "latitude": 13.058915,
+   "longitude": 80.241001,
+   "capacity": 3,
+   "base_price_per_hour": 35,
+   "vehicle_type_supported": "Two-Wheeler"
+  },
+  {
+   "dataset_slot_id": "SLOT0392",
+   "dataset_owner_id": "OWN0211",
+   "parking_zone": "Zone B",
+   "name": "IT / office corridor Parking 07 (Zone B)",
+   "latitude": 13.031491,
+   "longitude": 80.258551,
+   "capacity": 6,
+   "base_price_per_hour": 70,
+   "vehicle_type_supported": "SUV"
+  },
+  {
+   "dataset_slot_id": "SLOT0395",
+   "dataset_owner_id": "OWN0028",
+   "parking_zone": "Zone F",
+   "name": "Hospital area Parking 08 (Zone F)",
+   "latitude": 13.047713,
+   "longitude": 80.250969,
+   "capacity": 2,
+   "base_price_per_hour": 45,
+   "vehicle_type_supported": "Car"
+  },
+  {
+   "dataset_slot_id": "SLOT0400",
+   "dataset_owner_id": "OWN0293",
+   "parking_zone": "Zone E",
+   "name": "University campus Parking 07 (Zone E)",
+   "latitude": 13.046424,
+   "longitude": 80.218425,
+   "capacity": 4,
+   "base_price_per_hour": 15,
+   "vehicle_type_supported": "Two-Wheeler"
+  },
+  {
+   "dataset_slot_id": "SLOT0405",
+   "dataset_owner_id": "OWN0045",
+   "parking_zone": "Zone C",
+   "name": "Shopping and leisure district Parking 05 (Zone C)",
+   "latitude": 13.066469,
+   "longitude": 80.230702,
+   "capacity": 6,
+   "base_price_per_hour": 50,
+   "vehicle_type_supported": "Car"
+  },
+  {
+   "dataset_slot_id": "SLOT0413",
+   "dataset_owner_id": "OWN0062",
+   "parking_zone": "Zone B",
+   "name": "IT / office corridor Parking 08 (Zone B)",
+   "latitude": 13.043904,
+   "longitude": 80.2575,
+   "capacity": 10,
+   "base_price_per_hour": 50,
+   "vehicle_type_supported": "Car"
+  },
+  {
+   "dataset_slot_id": "SLOT0416",
+   "dataset_owner_id": "OWN0203",
+   "parking_zone": "Zone G",
+   "name": "Residential north Parking 04 (Zone G)",
+   "latitude": 13.096998,
+   "longitude": 80.242676,
+   "capacity": 8,
+   "base_price_per_hour": 20,
+   "vehicle_type_supported": "Car"
+  },
+  {
+   "dataset_slot_id": "SLOT0426",
+   "dataset_owner_id": "OWN0051",
+   "parking_zone": "Zone B",
+   "name": "IT / office corridor Parking 09 (Zone B)",
+   "latitude": 13.02439,
+   "longitude": 80.264842,
+   "capacity": 3,
+   "base_price_per_hour": 55,
+   "vehicle_type_supported": "All"
+  },
+  {
+   "dataset_slot_id": "SLOT0429",
+   "dataset_owner_id": "OWN0051",
+   "parking_zone": "Zone H",
+   "name": "Suburban outskirts Parking 08 (Zone H)",
+   "latitude": 13.093278,
+   "longitude": 80.192604,
+   "capacity": 6,
+   "base_price_per_hour": 15,
+   "vehicle_type_supported": "All"
+  },
+  {
+   "dataset_slot_id": "SLOT0433",
+   "dataset_owner_id": "OWN0028",
+   "parking_zone": "Zone A",
+   "name": "Central business district Parking 12 (Zone A)",
+   "latitude": 13.050788,
+   "longitude": 80.243651,
+   "capacity": 2,
+   "base_price_per_hour": 50,
+   "vehicle_type_supported": "All"
+  },
+  {
+   "dataset_slot_id": "SLOT0436",
+   "dataset_owner_id": "OWN0142",
+   "parking_zone": "Zone A",
+   "name": "Central business district Parking 13 (Zone A)",
+   "latitude": 13.05406,
+   "longitude": 80.240297,
+   "capacity": 4,
+   "base_price_per_hour": 50,
+   "vehicle_type_supported": "Car"
+  },
+  {
+   "dataset_slot_id": "SLOT0451",
+   "dataset_owner_id": "OWN0176",
+   "parking_zone": "Zone C",
+   "name": "Shopping and leisure district Parking 06 (Zone C)",
+   "latitude": 13.069127,
+   "longitude": 80.222894,
+   "capacity": 10,
+   "base_price_per_hour": 20,
+   "vehicle_type_supported": "Two-Wheeler"
+  },
+  {
+   "dataset_slot_id": "SLOT0453",
+   "dataset_owner_id": "OWN0028",
+   "parking_zone": "Zone A",
+   "name": "Central business district Parking 14 (Zone A)",
+   "latitude": 13.057559,
+   "longitude": 80.239069,
+   "capacity": 1,
+   "base_price_per_hour": 65,
+   "vehicle_type_supported": "All"
+  },
+  {
+   "dataset_slot_id": "SLOT0456",
+   "dataset_owner_id": "OWN0051",
+   "parking_zone": "Zone H",
+   "name": "Suburban outskirts Parking 09 (Zone H)",
+   "latitude": 13.089412,
+   "longitude": 80.196407,
+   "capacity": 3,
+   "base_price_per_hour": 10,
+   "vehicle_type_supported": "Two-Wheeler"
+  },
+  {
+   "dataset_slot_id": "SLOT0458",
+   "dataset_owner_id": "OWN0176",
+   "parking_zone": "Zone C",
+   "name": "Shopping and leisure district Parking 07 (Zone C)",
+   "latitude": 13.070718,
+   "longitude": 80.229443,
+   "capacity": 3,
+   "base_price_per_hour": 35,
+   "vehicle_type_supported": "Two-Wheeler"
+  },
+  {
+   "dataset_slot_id": "SLOT0499",
+   "dataset_owner_id": "OWN0282",
+   "parking_zone": "Zone E",
+   "name": "University campus Parking 08 (Zone E)",
+   "latitude": 13.040806,
+   "longitude": 80.216442,
+   "capacity": 3,
+   "base_price_per_hour": 15,
+   "vehicle_type_supported": "SUV"
+  }
+ ]
+}

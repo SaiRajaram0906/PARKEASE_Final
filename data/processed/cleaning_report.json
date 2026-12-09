@@ -1,0 +1,59 @@
+{
+  "missing_before": {
+    "users": {
+      "preferred_vehicle_type": 36
+    },
+    "slots": {
+      "vehicle_type_supported": 10
+    },
+    "bookings": {
+      "occupancy_rate": 636,
+      "booking_duration_hours": 509,
+      "price_per_hour": 424,
+      "distance_km": 848,
+      "demand_level": 636
+    }
+  },
+  "bookings": {
+    "distance_km_zone_medians": {
+      "Zone A": 0.66,
+      "Zone B": 0.88,
+      "Zone C": 0.76,
+      "Zone D": 0.78,
+      "Zone E": 0.91,
+      "Zone F": 0.71,
+      "Zone G": 1.01,
+      "Zone H": 1.13
+    },
+    "demand_level": {
+      "missing_before": 636,
+      "filled_from_same_slot_hour": 6,
+      "left_missing": 630
+    }
+  },
+  "users": {
+    "preferred_vehicle_type": {
+      "inferred": 36,
+      "mode": 0
+    }
+  },
+  "slots": {
+    "vehicle_type_supported": {
+      "inferred": 10,
+      "mode": 0
+    }
+  },
+  "missing_after": {
+    "users": {},
+    "slots": {},
+    "bookings": {
+      "demand_level": 630
+    }
+  },
+  "rows": {
+    "users": 1800,
+    "slots": 500,
+    "bookings": 42378
+  },
+  "max_total_amount_error_after_cleaning": 0.0
+}
