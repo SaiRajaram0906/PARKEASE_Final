@@ -4,7 +4,7 @@ services:
     name: parkease
     runtime: node
     plan: free
-    buildCommand: corepack enable && pnpm install --frozen-lockfile && pnpm --filter @workspace/parkease build && pnpm --filter @workspace/api-server build
+    buildCommand: corepack enable && pnpm install --frozen-lockfile --allow-build=esbuild && pnpm --filter @workspace/parkease build && pnpm --filter @workspace/api-server build
     startCommand: node --enable-source-maps backend/dist/index.mjs
     healthCheckPath: /api/healthz
     envVars:
